@@ -2,7 +2,7 @@
 layout: page
 title: I Can Speech
 description: Presentation and interview practice with speech-to-text and AI feedback
-img: assets/img/projects/icanspeech-dashboard.jpg
+img: assets/img/projects/ics-logo.jpg
 importance: 4
 category: development
 permalink: /projects/i-can-speech/
@@ -12,22 +12,55 @@ permalink: /projects/i-can-speech/
 
 ### Overview
 
-I Can Speech helps users prepare for presentations and interviews. The user records a practice run in the browser,
-speech-to-text turns it into a transcript, and an AI analysis report gives feedback.
+I Can Speech helps people prepare for presentations and interviews. The user records a practice run in the browser,
+speech-to-text turns it into a transcript, and an AI report gives feedback on what to improve. *"I can speak, too!"*
 
-<img src="/assets/img/projects/icanspeech-dashboard.jpg" class="img-fluid rounded z-depth-1" alt="I Can Speech dashboard">
-<div class="caption">Dashboard with practice projects and scores.</div>
+### My role
 
-### Features
+- Came up with the idea and planned the whole service, from the practice flow and the AI feedback criteria to the "messages from the sea" feature
+- Designed and developed the web app with my teammate
 
-- **Presentation practice**: upload slides (PDF) and a script, then record a run
-- **Interview practice**: answer the question of the day on video
-- **AI report**: scores clarity, consistency, and confidence; flags filler words and repetition; reviews content, structure (introduction–body–conclusion), tone, and how well the message comes across
-- **Progress tracking**: compares the number of practice runs with the user's goal
+### How it works
+
+**1. Sign in and see your projects.** Each practice project is a presentation or an interview, with its number of recordings and the last practice date.
+
+<div class="row mt-3">
+  <div class="col-sm"><img src="/assets/img/projects/ics-login.jpg" class="img-fluid rounded z-depth-1" alt="Sign-in screen"></div>
+  <div class="col-sm"><img src="/assets/img/projects/ics-projects.jpg" class="img-fluid rounded z-depth-1" alt="All projects"></div>
+</div>
+
+**2. Practice a presentation.** Upload the slides (PDF), write a script to refer to, turn on the camera, and record.
+
+<div class="row mt-3">
+  <div class="col-sm"><img src="/assets/img/projects/ics-project-empty.jpg" class="img-fluid rounded z-depth-1" alt="A new presentation project"></div>
+  <div class="col-sm"><img src="/assets/img/projects/ics-record.jpg" class="img-fluid rounded z-depth-1" alt="Presentation practice and recording"></div>
+</div>
+
+**3. Get an AI report.** The recording is transcribed with Whisper, and Gemini reviews the talk:
+word and sentence statistics, filler words and repetition, content, structure (introduction–body–conclusion), tone, and overall delivery.
+
+<img src="/assets/img/projects/ics-report.jpg" class="img-fluid rounded z-depth-1" alt="AI analysis report: speech statistics, transcript, and feedback by category">
+
+**4. Track progress.** Every practice run is saved, and progress is measured against the goal number of runs set when creating the project.
+
+<img src="/assets/img/projects/ics-sessions.jpg" class="img-fluid rounded z-depth-1" alt="Practice sessions and progress">
+
+**5. Practice interviews.** A question of the day, with answer tips and a memo pad, and the same recording and feedback flow.
+
+<img src="/assets/img/projects/ics-interview.jpg" class="img-fluid rounded z-depth-1" alt="Interview practice">
+
+**6. Messages from the sea.** Bottles float across the screen; click one to read an encouraging message, a speaking tip, or a quote left by other users, or write your own.
+
+<div class="row mt-3">
+  <div class="col-sm"><img src="/assets/img/projects/ics-bottles.jpg" class="img-fluid rounded z-depth-1" alt="Messages in bottles"></div>
+  <div class="col-sm"><img src="/assets/img/projects/ics-message.jpg" class="img-fluid rounded z-depth-1" alt="Writing a new message"></div>
+</div>
+
+The app also collects expert speech videos (such as TED talks) by category and difficulty, to learn from.
 
 ### Tech
 
-Next.js · Whisper (STT) · Gemini API · MongoDB · AWS S3 · NextAuth · Prisma
+Next.js · Whisper (STT) · Gemini API · MongoDB · AWS S3 · NextAuth · Prisma · react-pdf
 
 ### Links
 
