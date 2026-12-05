@@ -77,7 +77,7 @@ Exchange Student, Winter Semester 2026/27<br>
 <ul><li>VR user study comparing visual, auditory, and haptic heartbeat feedback (normal vs. fast); implemented haptic feedback and Unity–VR integration, with ECG (Polar) measurement.</li></ul></div>
 
 <div class="entry"><div class="entry-head"><div><b><a href="/projects/gazeadhd/">GazeADHD</a></b> · Health Innovation Lab, University of Tübingen</div><div class="when">2026 – in progress</div></div>
-<ul><li>Tutored team project: a Nextflow ML pipeline on children's pupil and gaze data; model tuning, lapse label design, and analysis.</li></ul></div>
+<ul><li>Interdisciplinary team of computer science and medical students, supervised by a professor and two tutors: a Nextflow ML pipeline on children's pupil and gaze data; model tuning, lapse label design, and analysis.</li></ul></div>
 
 <div class="entry"><div class="entry-head"><div><b><a href="/projects/retrots/">RetroTS</a></b> · NLP course, Korea University</div><div class="when">2026</div></div>
 <ul><li>Multimodal time-series forecasting with PatchTST embeddings, FAISS retrieval, and LLM-based contextual verification; led Economy-domain optimization, FNSPID preprocessing, and cross-domain failure analysis.</li>
