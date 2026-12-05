@@ -28,7 +28,7 @@ Semi-structured interviews with five people who groom without corrective lenses 
 
 Built in Python / PyQt5 with three concurrent threads: a UI thread, a **vision thread** (camera at 30 fps, MediaPipe, OpenCV, EyeGestures), and a voice thread (SpeechRecognition).
 
-<img src="/assets/img/projects/avm-architecture.jpg" class="img-fluid rounded z-depth-1" alt="Adaptive Vision Mirror system architecture">
+<img src="/assets/img/projects/avm-architecture.jpg" class="img-fluid rounded" alt="Adaptive Vision Mirror system architecture">
 <div class="caption">Development workflow and system architecture (figure from the team's final report).</div>
 
 ### My role: Vision AI
@@ -50,8 +50,8 @@ SUS- and UEQ-based questionnaires, and a debrief interview.
 - Voice commands often needed several attempts, and four participants said the image felt "like a webcam, not a mirror." The main lesson: in assistive UI, users need to see **why** a command failed, not only that it failed.
 
 <div class="row mt-3">
-  <div class="col-sm"><img src="/assets/img/projects/avm-sus.jpg" class="img-fluid rounded z-depth-1" alt="SUS scores per participant"></div>
-  <div class="col-sm"><img src="/assets/img/projects/avm-ueq.jpg" class="img-fluid rounded z-depth-1" alt="UEQ scores per dimension"></div>
+  <div class="col-sm"><img src="/assets/img/projects/avm-sus.jpg" class="img-fluid rounded" alt="SUS scores per participant"></div>
+  <div class="col-sm"><img src="/assets/img/projects/avm-ueq.jpg" class="img-fluid rounded" alt="UEQ scores per dimension"></div>
 </div>
 <div class="caption">SUS score per participant (left) and UEQ-based scores per dimension (right).</div>
 

@@ -32,15 +32,15 @@ and dodge cups, bowls, and kettles on the floor and objects falling from the she
 while a broken feeding machine shoots feed at you like popcorn.
 
 <div class="row mt-3">
-  <div class="col-sm"><img src="/assets/img/projects/gooscape-stage2.jpg" class="img-fluid rounded z-depth-1" alt="Stage 2: freeing caged geese"></div>
-  <div class="col-sm"><img src="/assets/img/projects/gooscape-stage2b.jpg" class="img-fluid rounded z-depth-1" alt="Stage 2: dodging the feeding machine"></div>
+  <div class="col-sm"><img src="/assets/img/projects/gooscape-stage2.jpg" class="img-fluid rounded" alt="Stage 2: freeing caged geese"></div>
+  <div class="col-sm"><img src="/assets/img/projects/gooscape-stage2b.jpg" class="img-fluid rounded" alt="Stage 2: dodging the feeding machine"></div>
 </div>
 <div class="caption">Stage 2: free the caged geese while dodging the feeding machine.</div>
 
 **Endings.** Get caught, and it is game over. Reach the exit with everyone, and you are free:
 the geese end up roaming a grassy campus — a nod to the geese that actually live on the KAIST campus.
 
-<img src="/assets/img/projects/gooscape-ending.jpg" class="img-fluid rounded z-depth-1" alt="Happy ending: geese free on a campus">
+<img src="/assets/img/projects/gooscape-ending.jpg" class="img-fluid rounded" alt="Happy ending: geese free on a campus">
 <div class="caption">Happy ending.</div>
 
 ### Tech

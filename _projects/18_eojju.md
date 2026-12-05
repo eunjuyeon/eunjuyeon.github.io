@@ -27,30 +27,57 @@ You hang a prize on the nail, and once it is up, there is no backing out.
 It hatches after the first win, evolves after 5 wins, and reaches its final form after 10 wins.
 
 <div class="row mt-3">
-  <div class="col-sm"><img src="/assets/img/projects/eojju-home.jpg" class="img-fluid rounded z-depth-1" alt="Home screen with an egg"></div>
-  <div class="col-sm"><img src="/assets/img/projects/eojju-pets.jpg" class="img-fluid rounded z-depth-1" alt="Pet growth stages: egg, baby dragon, dragon, final form"></div>
+  <div class="col-sm"><img src="/assets/img/projects/eojju-home.jpg" class="img-fluid rounded" alt="Home screen with an egg"></div>
+  <div class="col-sm"><img src="/assets/img/projects/eojju-pets.jpg" class="img-fluid rounded" alt="Pet growth stages: egg, baby dragon, dragon, final form"></div>
 </div>
 <div class="caption">Home screen, and the pet growth stages (egg → 1 win → 5 wins → 10 wins).</div>
 
-**2. Today's horoscope.** A zodiac fortune that changes every day adds a little tension before a contest.
+**2. Today's horoscope and my page.** A zodiac fortune that changes every day adds a little tension before a contest,
+and my page shows each user's win rate.
+
+<div class="row mt-3">
+  <div class="col-sm-3"><img src="/assets/img/projects/eojju-horoscope.jpg" class="img-fluid rounded" alt="Today's horoscope"></div>
+  <div class="col-sm-3"><img src="/assets/img/projects/eojju-mypage.jpg" class="img-fluid rounded" alt="My page with win rate"></div>
+</div>
 
 **3. Start a new bet.** Enter the bet's name, what it is about, who is playing, a deadline, and what is at stake.
 Type the prize and the app finds a picture of it automatically.
 
-**4. Records.** See ongoing bets and past results. When a bet ends, choose the winner: the winner sees *YOU WIN!*,
-the loser sees *YOU LOSE…* and a button to send the prize as a KakaoTalk gift.
+<div class="row mt-3">
+  <div class="col-sm-3"><img src="/assets/img/projects/eojju-new-bet.jpg" class="img-fluid rounded" alt="New bet form"></div>
+</div>
 
-**5. Draw.** For 1 to 6 players, open treasure chests to decide the order by luck.
+**4. Records and results.** The records page lists ongoing bets and past results. When a bet ends, you choose the winner:
+the winner sees *YOU WIN!* with a button to ask for the prize, and the loser sees *YOU LOSE…* with a button to send it as a KakaoTalk gift.
 
-<img src="/assets/img/projects/eojju-draw.jpg" class="img-fluid rounded z-depth-1" width="260" alt="Draw setup screen">
-<div class="caption">Draw: choose the number of players and enter their names.</div>
+<div class="row mt-3">
+  <div class="col-sm-3"><img src="/assets/img/projects/eojju-records.jpg" class="img-fluid rounded" alt="Ongoing bets"></div>
+  <div class="col-sm-3"><img src="/assets/img/projects/eojju-records-done.jpg" class="img-fluid rounded" alt="Records with a win and a finished bet"></div>
+  <div class="col-sm-3"><img src="/assets/img/projects/eojju-choose-winner.jpg" class="img-fluid rounded" alt="Choosing the winner"></div>
+</div>
+<div class="row mt-3">
+  <div class="col-sm-3"><img src="/assets/img/projects/eojju-win.jpg" class="img-fluid rounded" alt="YOU WIN screen"></div>
+  <div class="col-sm-3"><img src="/assets/img/projects/eojju-lose.jpg" class="img-fluid rounded" alt="YOU LOSE screen"></div>
+</div>
 
-**6. Ranking.** Compare win records with friends.
+**5. Draw.** For 1 to 6 players, enter names in order and open the treasure chest to decide the order by luck.
+
+<div class="row mt-3">
+  <div class="col-sm-3"><img src="/assets/img/projects/eojju-draw-setup.jpg" class="img-fluid rounded" alt="Draw setup"></div>
+  <div class="col-sm-3"><img src="/assets/img/projects/eojju-draw-result.jpg" class="img-fluid rounded" alt="Draw result"></div>
+</div>
+
+**6. Ranking.** Compare win records with all users or only with friends.
+
+<div class="row mt-3">
+  <div class="col-sm-3"><img src="/assets/img/projects/eojju-ranking.jpg" class="img-fluid rounded" alt="Friend ranking"></div>
+</div>
 
 ### Ideas for next steps
 
-- A trust score that lowers the ranking of people who lose a bet but never hand over the prize
-- More things to bet: money via KakaoPay, or pride via an Instagram story
+- **Trust score.** If someone loses a bet but never hands over the prize, their trust score drops, and this is reflected in their ranking.
+- **KakaoPay and Instagram story.** Under *New bet → What's at stake?*, let people bet money (KakaoPay) or their pride (an Instagram story),
+  not only a KakaoTalk gift.
 
 ### Tech
 

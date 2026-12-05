@@ -41,7 +41,7 @@ React Native · Expo · TypeScript · Zustand · TanStack Query · TTS / STT · 
 
 ### Poster
 
-<a href="https://github.com/eunjuyeon/gamttori/blob/main/docs/poster.pdf"><img src="/assets/img/projects/gamttori-poster.jpg" class="img-fluid rounded z-depth-1" alt="Gamttorine CRP poster"></a>
+<a href="https://github.com/eunjuyeon/gamttori/blob/main/docs/poster.pdf"><img src="/assets/img/projects/gamttori-poster.jpg" class="img-fluid rounded" alt="Gamttorine CRP poster"></a>
 
 ### Links
 
