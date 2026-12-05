@@ -7,12 +7,16 @@ category: development
 permalink: /projects/gooscape/
 ---
 
-**2025**
+**KAIST Immersion Camp (Madcamp), Week 4 · Summer 2025**
 
 ### Overview
 
-GOOSCAPE is a 2D game set on a French goose farm, designed and built in Unity.
+*"Welcome to Henri's foie gras farm."* GOOSCAPE is a 2D game set on a French goose farm, designed and built in Unity.
 
 ### Tech
 
-Unity
+Unity · C#
+
+### Links
+
+- Code: [github.com/pear27/GOOSCAPE](https://github.com/pear27/GOOSCAPE)

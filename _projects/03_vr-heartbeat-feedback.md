@@ -31,4 +31,4 @@ Unity · C# · Meta Quest 3S · Polar H10 (ECG)
 
 ### Links
 
-- Code: [github.com/eunjuyeon/VR-Heartbeat-Feedback](https://github.com/eunjuyeon/VR-Heartbeat-Feedback)
+- Code: [github.com/eunjuyeon/vr-heartbeat-feedback](https://github.com/eunjuyeon/vr-heartbeat-feedback)

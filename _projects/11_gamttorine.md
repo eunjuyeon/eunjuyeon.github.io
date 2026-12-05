@@ -7,16 +7,42 @@ category: development
 permalink: /projects/gamttorine/
 ---
 
-**Creative Research Project (CRP), Korea University · 2025 · 1st Place**
+**Creative Research Project (CRP), Korea University · 2025 · team of 6 · 1st Place**
 
 ### Overview
 
-Gamttorine is a literature therapy app that supports the emotional well-being of older adults.
-Users keep a 30-day poetry reflection journal, accompanied by a character named **Gamttori**.
+Older adults in Korea face both emotional isolation and the lowest digital literacy of any surveyed age group.
+Literary therapy can help with mood and self-esteem in later life, but it is usually offered offline.
+Gamttorine brings its structure (*reading a poem → putting feelings into words → telling one's own story*) into a mobile app
+designed around older users' needs.
+
+- **30-day journey in 10 thematic blocks**, from "present self" and memories to relationships, values, and one's own story.
+  Poems and reflective questions were chosen by the Korean-literature members of the team, with reference to literary-therapy research and psychological scales (GDS, RSES).
+- **Gamttori storytelling**: Gamttori, a persimmon-tree spirit, grows from a seed to a tree over the 30 days. A new short story video unlocks every three days to encourage users to come back.
+- **Accessibility for older users**: large text and buttons, one action per screen, high contrast, a single linear flow, and voice input and output (TTS/STT) so that typing is never required.
 
 ### My role
 
-- Led service planning and UI/UX design
-- Developed the frontend
-- Created the Gamttori character
-- Proposed a storyline and personalized printed books based on users' 30-day poetry reflection journals
+- Proposed the Gamttori character concept that became the core of the app
+- Built the **entire frontend** (React Native / Expo): screen flow, login, poem reading with TTS/STT, story video playback, and the records calendar
+- Contributed to service planning and UI/UX design, including personalized printed books based on users' 30-day reflection journals
+
+### User testing
+
+A first usability test with two Korean-literature students found the story flow emotionally engaging, and asked for larger text and buttons,
+stronger contrast, and faster loading. The next steps are a test with older adults and an emotion-aware poem recommender.
+
+### Tech
+
+React Native · Expo · TypeScript · Zustand · TanStack Query · TTS / STT · Supabase (backend by a teammate)
+
+### Poster
+
+<a href="https://github.com/eunjuyeon/gamttori/blob/main/docs/poster.pdf"><img src="/assets/img/projects/gamttori-poster.jpg" class="img-fluid rounded z-depth-1" alt="Gamttorine CRP poster"></a>
+
+### Links
+
+- Live web version: [gamttori-front2.vercel.app](https://gamttori-front2.vercel.app)
+- Code: [github.com/eunjuyeon/gamttori](https://github.com/eunjuyeon/gamttori)
+- Final report (Korean, 32 pages): [final-report.pdf](https://github.com/eunjuyeon/gamttori/blob/main/docs/final-report.pdf)
+- Poster: [poster.pdf](https://github.com/eunjuyeon/gamttori/blob/main/docs/poster.pdf)
