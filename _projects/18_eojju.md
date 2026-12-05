@@ -16,6 +16,11 @@ permalink: /projects/eojju/
 Eojju (Korean slang for "Oh, really?") is a mobile app for friendly bets between friends.
 You hang a prize on the nail, and once it is up, there is no backing out.
 
+### My role
+
+- Came up with the idea and planned the service together with my teammate (team of 2)
+- Developed the **frontend**
+
 ### How it works
 
 **1. Home and your pet.** Each user raises a pet that starts as an egg.

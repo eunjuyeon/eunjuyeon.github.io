@@ -35,7 +35,7 @@ cv:
 
     Projects:
       - name: RetroTS — 2026
-        summary: Multimodal time-series forecasting pipeline integrating PatchTST embeddings, FAISS retrieval, and LLM-based contextual verification.
+        summary: Multimodal time-series forecasting pipeline integrating PatchTST embeddings, FAISS retrieval, and LLM-based contextual verification. Selected as an outstanding project of the course.
         highlights:
           - Led model optimization for the Economy domain, FNSPID data preprocessing, and cross-domain failure analysis
 

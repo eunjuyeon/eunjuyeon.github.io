@@ -1,14 +1,14 @@
 ---
 layout: page
 title: RetroTS
-description: Multimodal retrieval-augmented time-series forecasting with LLM-based context verification
+description: Multimodal retrieval-augmented time-series forecasting with LLM-based context verification · selected as an outstanding project
 img: assets/img/projects/retrots-overview.jpg
 importance: 1
 category: research
 permalink: /projects/retrots/
 ---
 
-**NLP course team project, Korea University · 2026 · team of 2**
+**NLP course team project, Korea University · Spring 2026 · team of 2 · selected as an outstanding project at the end of the semester**
 
 ### Overview
 

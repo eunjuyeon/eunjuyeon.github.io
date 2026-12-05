@@ -24,6 +24,11 @@ Slogan: *verify with action, overcome with motivation.*
 </div>
 <div class="caption">Loading screen, home (weekly report and per-app usage), monthly calendar, and a verification photo.</div>
 
+### My role
+
+- Came up with the idea and planned the service together with my teammate (team of 2)
+- Developed the **frontend**
+
 ### Features
 
 - **Home**: weekly success rate, average screen time, per-day usage chart, live per-app usage with warnings

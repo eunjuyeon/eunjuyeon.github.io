@@ -1,22 +1,32 @@
 ---
 layout: page
 title: GazeADHD
-description: Classifying ADHD-related outcomes in children from pupil and gaze data with a Nextflow ML pipeline
+description: "[In progress] Can eye-tracking data predict attention lapses in children with ADHD? A Nextflow ML pipeline"
 importance: 4
 category: research
 permalink: /projects/gazeadhd/
 ---
 
-**Health Innovation Lab, University of Tübingen · 2026 · tutored team project · in progress**
+**Health Innovation Lab, University of Tübingen · Winter 2026/27 · tutored team project**
+
+> **🚧 In progress.** This page describes work so far and will be updated as the project develops.
 
 ### Overview
 
-The team is building a reproducible machine learning pipeline in **Nextflow** that classifies ADHD-related outcomes in children
-from pupil and gaze-tracking data.
+The team is building a reproducible machine learning pipeline in **Nextflow** on pupil and gaze-tracking data recorded while children
+(with ADHD on and off medication, and controls) perform a cognitive task.
+The current question is whether eye data recorded just **before** a trial can predict an upcoming **attention lapse**,
+the kind of signal smart glasses could one day use in real time.
 
 ### My role
 
-- Responsible for the **model tuning** stage: hyperparameter tuning of the logistic regression classifier
+- Wrote the **model tuning** stage (logistic regression with grid search), and caught that the data had more sessions than children,
+  so splits must be grouped **by child** to avoid leakage between training and test data
+- Worked on the **lapse label design** and checked what the labels actually capture, including shuffle tests of whether slow responses cluster in time
+  (apparent clustering turned out to be a practice effect)
+- Tested per-child feature normalization and reaction-time-based labels. So far, eye data before a trial adds little over behavioural baselines,
+  which we are treating as an informative negative result
+- Next directions under discussion: **detecting** lapses from eye data during a trial, and session-level questions such as medication status
 
 ### Tech
 

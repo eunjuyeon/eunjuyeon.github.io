@@ -9,8 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Exchange student, University of Tübingen</p>
-    <p>Winter Semester 2026/27</p>
+    <p>Korea University</p>
     <p>Seoul, Republic of Korea</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"

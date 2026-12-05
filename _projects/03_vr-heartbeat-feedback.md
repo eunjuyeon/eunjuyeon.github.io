@@ -1,13 +1,15 @@
 ---
 layout: page
 title: VR Heartbeat Feedback
-description: Does seeing, hearing, or feeling a heartbeat in VR change how people perceive their own heart rate?
+description: "[In progress] Does seeing, hearing, or feeling a heartbeat in VR change how people perceive their own heart rate?"
 importance: 3
 category: research
 permalink: /projects/vr-heartbeat-feedback/
 ---
 
-**Current Topics in Human-Computer Interaction (Prof. Niels Henze), University of Tübingen · Winter 2026/27 · team of 3 · in progress**
+**Current Topics in Human-Computer Interaction (Prof. Niels Henze), University of Tübingen · Winter 2026/27 · team of 3**
+
+> **🚧 In progress.** The VR environment and ECG pipeline are built; the user study (data collection) is planned through January 2027. This page will be updated with results.
 
 ### Overview
 

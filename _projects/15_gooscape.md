@@ -15,6 +15,11 @@ permalink: /projects/gooscape/
 *"Welcome to Henri's foie gras farm."* Foie gras is made by force-feeding geese or ducks to fatten their livers, a practice called gavage.
 GOOSCAPE is a 2D horror game set on a French farm that still holds on to this practice. You play a goose trying to escape.
 
+### My role
+
+- Came up with the concept and story together with my teammate (team of 2)
+- Designed **Stage 1** (the slaughterhouse escape) and developed its effects
+
 ### How the game goes
 
 **Opening.** On an ordinary day at the slaughterhouse, the farmer gets a phone call from a restaurant about today's geese, and steps away.
