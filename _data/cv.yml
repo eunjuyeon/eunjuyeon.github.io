@@ -44,12 +44,12 @@ cv:
         highlights:
           - Implemented real-time hand tracking (MediaPipe), temporal smoothing via Lerp and moving average filters, and gaze tracking with EyeGestures
 
-      - name: Heartbeat Feedback VR User Study (Human-Computer Interaction, University of Tübingen, 2026)
+      - name: VR Heartbeat Feedback (Human-Computer Interaction, University of Tübingen, 2026)
         summary: Comparing how visual, auditory, and haptic feedback (normal vs. fast heartbeat patterns) affect users' perception and responses.
         highlights:
           - Implemented haptic feedback and Unity–VR integration, with ECG (Polar) measurement
 
-      - name: ADHD Classification Pipeline (Health Innovation Lab, University of Tübingen, 2026)
+      - name: GazeADHD (Health Innovation Lab, University of Tübingen, 2026)
         summary: Tutored team project building a Nextflow machine learning pipeline classifying ADHD-related outcomes in children from pupil and gaze-tracking data.
         highlights:
           - Responsible for logistic regression hyperparameter tuning

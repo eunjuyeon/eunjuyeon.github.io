@@ -1,26 +1,34 @@
 ---
 layout: page
-title: Heartbeat Feedback in VR
-description: A user study comparing visual, auditory, and haptic heartbeat feedback
+title: VR Heartbeat Feedback
+description: Does seeing, hearing, or feeling a heartbeat in VR change how people perceive their own heart rate?
 importance: 3
 category: research
 permalink: /projects/vr-heartbeat-feedback/
 ---
 
-**Current Topics in Human-Computer Interaction, University of Tübingen · 2026–27 · team of 3 · in progress**
+**Current Topics in Human-Computer Interaction (Prof. Niels Henze), University of Tübingen · Winter 2026/27 · team of 3 · in progress**
 
 ### Overview
 
-How does feedback about a heartbeat change what people perceive and how they respond in virtual reality?
-This study presents heartbeat feedback through three channels (**visual, auditory, haptic**) in two patterns (**normal** and **fast**),
-and measures participants' responses with questionnaires and ECG.
+Does seeing, hearing, or feeling a heartbeat in VR change how people perceive their own heart rate?
+This within-subjects user study runs in a Unity VR environment on Meta Quest 3S and delivers heartbeat feedback through three modalities:
+
+- **Visual**: a pulsing heart icon
+- **Audio**: a heartbeat sound
+- **Haptic**: controller vibration
+
+Each modality is presented in two patterns (**normal** and **fast**), while a Polar H10 chest strap records participants' ECG in real time.
 
 ### My role
 
-- Implemented the **haptic** feedback condition in VR
-- Integrated Unity with the VR headset
-- ECG measurement with a Polar sensor
+- Implemented the **haptic** feedback condition
+- Built and integrated the Unity project with the Quest VR headset
 
 ### Tech
 
-Unity · C# · VR · Polar ECG
+Unity · C# · Meta Quest 3S · Polar H10 (ECG)
+
+### Links
+
+- Code: [github.com/eunjuyeon/VR-Heartbeat-Feedback](https://github.com/eunjuyeon/VR-Heartbeat-Feedback)

@@ -1,10 +1,10 @@
 ---
 layout: page
-title: ADHD Classification from Pupil and Gaze Data
-description: A Nextflow machine learning pipeline built in the Health Innovation Lab
+title: GazeADHD
+description: Classifying ADHD-related outcomes in children from pupil and gaze data with a Nextflow ML pipeline
 importance: 4
 category: research
-permalink: /projects/adhd-gaze-pipeline/
+permalink: /projects/gazeadhd/
 ---
 
 **Health Innovation Lab, University of Tübingen · 2026 · tutored team project · in progress**
@@ -21,3 +21,7 @@ from pupil and gaze-tracking data.
 ### Tech
 
 Nextflow · Python · scikit-learn
+
+### Links
+
+- Code: [github.com/LauraFahrer/wearables](https://github.com/LauraFahrer/wearables) (team repository)
