@@ -49,8 +49,6 @@ or a phrase you write yourself.</div>
 <div class="row mt-3">
   <div class="col-sm-3"><img src="/assets/img/projects/jansori-calendar.jpg" class="img-fluid rounded" alt="Monthly calendar"></div>
   <div class="col-sm-3"><img src="/assets/img/projects/jansori-photo.jpg" class="img-fluid rounded" alt="Photo verification"></div>
-  <div class="col-sm-3"><img src="/assets/img/projects/jansori-photo-modal.jpg" class="img-fluid rounded" alt="Verification photo for a day"></div>
-  <div class="col-sm-3"><img src="/assets/img/projects/jansori-calendar-save.jpg" class="img-fluid rounded" alt="Saving the calendar as an image"></div>
 </div>
 <div class="caption"><b>4. Prove it with a photo.</b> After a nag, you put the phone down and take a photo of what you did instead.
 The calendar marks each day as a success or failure and keeps the photos, and the whole month can be saved to the gallery as one image.</div>
