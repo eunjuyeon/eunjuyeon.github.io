@@ -90,7 +90,7 @@ Exchange Student, Winter Semester 2026/27<br>
 <ul><li>Literature review on evaluating educational LLMs; co-author of the <a href="https://arxiv.org/abs/2601.13882">OpenLearnLM Benchmark</a> paper (arXiv preprint, 2026).</li></ul></div>
 
 <div class="entry"><div class="entry-head"><div><b><a href="/projects/gamttorine/">Gamttorine (감또리네)</a></b> · CRP Competition, <b>1st Place</b></div><div class="when">2025</div></div>
-<ul><li>Literature therapy app for older adults; led service planning and UI/UX design, proposed the Gamttori character concept, and built the entire frontend.</li></ul></div>
+<ul><li>Literature therapy app for older adults; led service planning and UI/UX design, created the Gamttori character and its concept, and built the entire frontend.</li></ul></div>
 
 <div class="entry"><div class="entry-head"><div><b><a href="/projects/geudae-ege/">ㄱㄷ에게</a></b> · SKYST Hackathon, <b>1st Place</b></div><div class="when">2025</div></div>
 <ul><li>Retro-style anonymous messaging web app using Korean initials; led planning, UI/UX design, and frontend development.</li></ul></div>
