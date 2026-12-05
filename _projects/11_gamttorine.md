@@ -35,13 +35,13 @@ designed around older users' needs.
 A first usability test with two Korean-literature students found the story flow emotionally engaging, and asked for larger text and buttons,
 stronger contrast, and faster loading. The next steps are a test with older adults and an emotion-aware poem recommender.
 
+### Poster
+
+<div class="row mt-3 justify-content-center"><div class="col-sm-6"><a href="https://github.com/eunjuyeon/gamttori/blob/main/docs/poster.pdf"><img src="/assets/img/projects/gamttori-poster.jpg" class="img-fluid rounded" alt="Gamttorine CRP poster"></a></div></div>
+
 ### Tech
 
 React Native · Expo · TypeScript · Zustand · TanStack Query · TTS / STT · Supabase (backend by a teammate)
-
-### Poster
-
-<a href="https://github.com/eunjuyeon/gamttori/blob/main/docs/poster.pdf"><img src="/assets/img/projects/gamttori-poster.jpg" class="img-fluid rounded" alt="Gamttorine CRP poster"></a>
 
 ### Links
 

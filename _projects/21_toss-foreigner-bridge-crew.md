@@ -16,8 +16,12 @@ Toss is a Korean finance app. Our team created Instagram card news and reels tha
 use Toss services in Korea, such as payments, top-ups, transfers, and transit cards.
 Because all four of us were living in Germany, we produced the same content in **English and German** from the start and compared how each version performed.
 
-<img src="/assets/img/projects/toss-visitor-card-guide.jpg" class="img-fluid rounded" width="320" alt="How to get the Toss visitor card, Instagram card news cover">
+<div class="row mt-3 justify-content-center"><div class="col-sm-5"><img src="/assets/img/projects/toss-visitor-card-guide.jpg" class="img-fluid rounded" alt="How to get the Toss visitor card, Instagram card news cover"></div></div>
 <div class="caption">Card news: a step-by-step guide to the Toss visitor card.</div>
+
+### My role
+
+- Marketing and content planning: target audience, content ideas, and the English/German comparison
 
 ### Results
 
@@ -33,10 +37,6 @@ _Reactions = likes + saves + comments + shares._
   Language-specific content seemed to attract initial attention, while English content was treated as practical information by a wider audience.
 - **Format**: reels generally reached more people, but concise information-focused card news also performed well.
   Card news that delivered only the key information drew more reactions than trend-driven designs.
-
-### My role
-
-- Marketing and content planning: target audience, content ideas, and the English/German comparison
 
 ### Links
 

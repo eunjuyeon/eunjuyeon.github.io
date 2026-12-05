@@ -16,6 +16,16 @@ People with refractive errors (myopia, astigmatism, presbyopia) often take off t
 Conventional mirrors give no vision support, magnifying glasses distort and need a free hand, and smartphone camera apps need hand use and an awkward setup.
 Adaptive Vision Mirror is a smart mirror with a real-time picture-in-picture (PIP) magnifier that the user steers with **gaze, hand gestures, or voice**, so their hands stay on the task.
 
+### My role
+
+I was responsible for the Vision AI part of the system.
+
+- **Hand tracking** with MediaPipe (21 landmarks), smoothed with a moving-average filter so the magnifier follows the hand steadily
+- **Face region tracking** with Lerp smoothing of the face bounding box, which fixed distortion and blank regions in the zoomed view
+- **Gaze tracking** with EyeGestures v3, using two smoothing windows and a dead zone to reduce jitter, plus per-user calibration that can be saved and loaded
+- **Pinch-to-zoom** (1×–5×) from the distance between thumb and index fingertips, with a dead zone to ignore hand tremor
+- Designed the trackers as separate modules that pass structured data to the UI
+
 ### Needsfinding
 
 Semi-structured interviews with five people who groom without corrective lenses led to three design insights:
@@ -28,16 +38,8 @@ Semi-structured interviews with five people who groom without corrective lenses 
 
 Built in Python / PyQt5 with three concurrent threads: a UI thread, a **vision thread** (camera at 30 fps, MediaPipe, OpenCV, EyeGestures), and a voice thread (SpeechRecognition).
 
-<img src="/assets/img/projects/avm-architecture.jpg" class="img-fluid rounded" alt="Adaptive Vision Mirror system architecture">
+<div class="row mt-3 justify-content-center"><div class="col-12"><img src="/assets/img/projects/avm-architecture.jpg" class="img-fluid rounded" alt="Adaptive Vision Mirror system architecture"></div></div>
 <div class="caption">Development workflow and system architecture (figure from the team's final report).</div>
-
-### My role: Vision AI
-
-- **Hand tracking** with MediaPipe (21 landmarks), smoothed with a moving-average filter so the magnifier follows the hand steadily
-- **Face region tracking** with Lerp smoothing of the face bounding box, which fixed distortion and blank regions in the zoomed view
-- **Gaze tracking** with EyeGestures v3, using two smoothing windows and a dead zone to reduce jitter, plus per-user calibration that can be saved and loaded
-- **Pinch-to-zoom** (1×–5×) from the distance between thumb and index fingertips, with a dead zone to ignore hand tremor
-- Designed the trackers as separate modules that pass structured data to the UI
 
 ### User study
 
@@ -49,7 +51,7 @@ SUS- and UEQ-based questionnaires, and a debrief interview.
 - All five participants adapted to **gaze tracking** without training and described it as natural. One participant spontaneously used the mouth-zoom mode to remove a food particle.
 - Voice commands often needed several attempts, and four participants said the image felt "like a webcam, not a mirror." The main lesson: in assistive UI, users need to see **why** a command failed, not only that it failed.
 
-<div class="row mt-3">
+<div class="row mt-3 justify-content-center">
   <div class="col-sm"><img src="/assets/img/projects/avm-sus.jpg" class="img-fluid rounded" alt="SUS scores per participant"></div>
   <div class="col-sm"><img src="/assets/img/projects/avm-ueq.jpg" class="img-fluid rounded" alt="UEQ scores per dimension"></div>
 </div>

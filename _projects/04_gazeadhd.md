@@ -9,12 +9,12 @@ permalink: /projects/gazeadhd/
 
 **Health Innovation Lab, University of Tübingen · Winter 2026/27 · interdisciplinary team project**
 
-The Health Innovation Lab brings together medical and computer science students at the University of Tübingen,
-supervised by a professor and tutors. Our team includes a medical student.
-
 > **🚧 In progress.** This page describes work so far and will be updated as the project develops.
 
 ### Overview
+
+The Health Innovation Lab brings together medical and computer science students at the University of Tübingen,
+supervised by a professor and tutors. Our team includes a medical student.
 
 The team is building a reproducible machine learning pipeline in **Nextflow** on pupil and gaze-tracking data recorded while children
 (with ADHD on and off medication, and controls) perform a cognitive task.

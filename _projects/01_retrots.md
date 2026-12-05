@@ -20,23 +20,8 @@ RetroTS keeps numerical work and contextual judgment separate:
 - A sentence encoder (all-MiniLM-L6-v2) embeds the accompanying text, and **FAISS** retrieves candidates using chart and text similarity together.
 - An **LLM** checks each retrieved candidate and labels it as a valid analogue or a false similarity. The forecast is built mainly from the valid ones.
 
-<img src="/assets/img/projects/retrots-overview.jpg" class="img-fluid rounded" alt="RetroTS framework overview">
+<div class="row mt-3 justify-content-center"><div class="col-12"><img src="/assets/img/projects/retrots-overview.jpg" class="img-fluid rounded" alt="RetroTS framework overview"></div></div>
 <div class="caption">Framework overview (figure from the team's final report).</div>
-
-### Results (Economy domain, Time-MMD, n = 144)
-
-| Method                     | Directional accuracy | MAE reduction vs. Pure TS |
-| -------------------------- | -------------------- | ------------------------- |
-| Pure TS (PatchTST)         | 53.47%               | –                         |
-| Time-LLM                   | 58.33%               | +5.63%                    |
-| Naive RAG (w/o reflection) | 61.81%               | +5.08%                    |
-| **RetroTS**                | **70.14%** (p < 0.0001) | **+11.14%**            |
-
-<img src="/assets/img/projects/retrots-results.png" class="img-fluid rounded" alt="RetroTS results on the Economy domain">
-<div class="caption">Economy domain results. I designed this figure.</div>
-
-The gain over Naive RAG isolates the contribution of LLM-based context verification.
-On FNSPID (individual stocks with news), the effect was not significant, which we interpret as evidence that the approach works only when the accompanying text is causal and structured.
 
 ### My role
 
@@ -45,6 +30,23 @@ On FNSPID (individual stocks with news), the effect was not significant, which w
 - Modified the model to reach the best results in the **Economy** domain, running the pipeline on an AWS EC2 GPU instance
 - Ran the **failure analysis** across FNSPID and other domains
 - Designed the result tables and figures, and wrote the Experiments, Analysis, and Conclusion sections of the report
+
+### Results
+
+Economy domain of Time-MMD (n = 144).
+
+| Method                     | Directional accuracy | MAE reduction vs. Pure TS |
+| -------------------------- | -------------------- | ------------------------- |
+| Pure TS (PatchTST)         | 53.47%               | –                         |
+| Time-LLM                   | 58.33%               | +5.63%                    |
+| Naive RAG (w/o reflection) | 61.81%               | +5.08%                    |
+| **RetroTS**                | **70.14%** (p < 0.0001) | **+11.14%**            |
+
+<div class="row mt-3 justify-content-center"><div class="col-12"><img src="/assets/img/projects/retrots-results.png" class="img-fluid rounded" alt="RetroTS results on the Economy domain"></div></div>
+<div class="caption">Economy domain results. I designed this figure.</div>
+
+The gain over Naive RAG isolates the contribution of LLM-based context verification.
+On FNSPID (individual stocks with news), the effect was not significant, which we interpret as evidence that the approach works only when the accompanying text is causal and structured.
 
 ### Tech
 

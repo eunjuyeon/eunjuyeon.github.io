@@ -22,39 +22,32 @@ speech-to-text turns it into a transcript, and an AI report gives feedback on wh
 
 ### How it works
 
-**1. Sign in and see your projects.** Each practice project is a presentation or an interview, with its number of recordings and the last practice date.
-
-<div class="row mt-3">
-  <div class="col-sm"><img src="/assets/img/projects/ics-login.jpg" class="img-fluid rounded" alt="Sign-in screen"></div>
-  <div class="col-sm"><img src="/assets/img/projects/ics-projects.jpg" class="img-fluid rounded" alt="All projects"></div>
+<div class="row mt-3 justify-content-center">
+  <div class="col-sm-6"><img src="/assets/img/projects/ics-login.jpg" class="img-fluid rounded" alt="Sign-in screen"></div>
+  <div class="col-sm-6"><img src="/assets/img/projects/ics-projects.jpg" class="img-fluid rounded" alt="All projects"></div>
 </div>
+<div class="caption"><b>1. Sign in and see your projects.</b> Each practice project is a presentation or an interview, with its number of recordings and the last practice date.</div>
 
-**2. Practice a presentation.** Upload the slides (PDF), write a script to refer to, turn on the camera, and record.
-
-<div class="row mt-3">
-  <div class="col-sm"><img src="/assets/img/projects/ics-project-empty.jpg" class="img-fluid rounded" alt="A new presentation project"></div>
-  <div class="col-sm"><img src="/assets/img/projects/ics-record.jpg" class="img-fluid rounded" alt="Presentation practice and recording"></div>
+<div class="row mt-3 justify-content-center">
+  <div class="col-sm-6"><img src="/assets/img/projects/ics-project-empty.jpg" class="img-fluid rounded" alt="A new presentation project"></div>
+  <div class="col-sm-6"><img src="/assets/img/projects/ics-record.jpg" class="img-fluid rounded" alt="Presentation practice and recording"></div>
 </div>
+<div class="caption"><b>2. Practice a presentation.</b> Upload the slides (PDF), write a script to refer to, turn on the camera, and record.</div>
 
-**3. Get an AI report.** The recording is transcribed with Whisper, and Gemini reviews the talk:
-word and sentence statistics, filler words and repetition, content, structure (introduction–body–conclusion), tone, and overall delivery.
+<div class="row mt-3 justify-content-center"><div class="col-sm-6"><img src="/assets/img/projects/ics-report.jpg" class="img-fluid rounded" alt="AI analysis report: speech statistics, transcript, and feedback by category"></div></div>
+<div class="caption"><b>3. Get an AI report.</b> The recording is transcribed with Whisper, and Gemini reviews the talk: word and sentence statistics, filler words and repetition, content, structure (introduction–body–conclusion), tone, and overall delivery.</div>
 
-<div class="row mt-3"><div class="col-sm-6"><img src="/assets/img/projects/ics-report.jpg" class="img-fluid rounded" alt="AI analysis report: speech statistics, transcript, and feedback by category"></div></div>
+<div class="row mt-3 justify-content-center"><div class="col-sm-6"><img src="/assets/img/projects/ics-sessions.jpg" class="img-fluid rounded" alt="Practice sessions and progress"></div></div>
+<div class="caption"><b>4. Track progress.</b> Every practice run is saved, and progress is measured against the goal number of runs set when creating the project.</div>
 
-**4. Track progress.** Every practice run is saved, and progress is measured against the goal number of runs set when creating the project.
+<div class="row mt-3 justify-content-center"><div class="col-sm-6"><img src="/assets/img/projects/ics-interview.jpg" class="img-fluid rounded" alt="Interview practice"></div></div>
+<div class="caption"><b>5. Practice interviews.</b> A question of the day, with answer tips and a memo pad, and the same recording and feedback flow.</div>
 
-<div class="row mt-3"><div class="col-sm-6"><img src="/assets/img/projects/ics-sessions.jpg" class="img-fluid rounded" alt="Practice sessions and progress"></div></div>
-
-**5. Practice interviews.** A question of the day, with answer tips and a memo pad, and the same recording and feedback flow.
-
-<div class="row mt-3"><div class="col-sm-6"><img src="/assets/img/projects/ics-interview.jpg" class="img-fluid rounded" alt="Interview practice"></div></div>
-
-**6. Messages from the sea.** Bottles float across the screen; click one to read an encouraging message, a speaking tip, or a quote left by other users, or write your own.
-
-<div class="row mt-3">
-  <div class="col-sm"><img src="/assets/img/projects/ics-bottles.jpg" class="img-fluid rounded" alt="Messages in bottles"></div>
-  <div class="col-sm"><img src="/assets/img/projects/ics-message.jpg" class="img-fluid rounded" alt="Writing a new message"></div>
+<div class="row mt-3 justify-content-center">
+  <div class="col-sm-6"><img src="/assets/img/projects/ics-bottles.jpg" class="img-fluid rounded" alt="Messages in bottles"></div>
+  <div class="col-sm-6"><img src="/assets/img/projects/ics-message.jpg" class="img-fluid rounded" alt="Writing a new message"></div>
 </div>
+<div class="caption"><b>6. Messages from the sea.</b> Bottles float across the screen; click one to read an encouraging message, a speaking tip, or a quote left by other users, or write your own.</div>
 
 The app also collects expert speech videos (such as TED talks) by category and difficulty, to learn from.
 
