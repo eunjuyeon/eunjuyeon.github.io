@@ -17,7 +17,7 @@ Can daily weather, calendar, and neighborhood demographics predict how many 119 
 ### My role
 
 - Preprocessed the data
-- Built and evaluated the **KNN** and **decision tree** models
+- Built and evaluated the **KNN** and **decision tree** models, including tuning with grid search and analysis by temperature, typhoons, holidays, and beach season
 
 ### Data
 
@@ -34,10 +34,12 @@ Can daily weather, calendar, and neighborhood demographics predict how many 119 
 
 ### Results
 
-| Model / setup          | RMSE        | MAE         | R²          |
-| ---------------------- | ----------- | ----------- | ----------- |
-| XGBoost, random split  | 1.21        | 0.67        | 0.53        |
+| Model / setup | RMSE | MAE | R² |
+| --- | --- | --- | --- |
+| XGBoost, random split | 1.21 | 0.67 | 0.53 |
 | XGBoost, time-based CV | 1.28 ± 0.09 | 0.72 ± 0.07 | 0.41 ± 0.07 |
+| KNN (k = 10, distance weights), CV | 1.70 | – | – |
+| Decision tree (max depth 10), CV | 1.80 | – | – |
 
 Location and population were among the most important features, and wind speed ranked highest among weather variables.
 Per-category models performed poorly because daily counts per category are very sparse, so predicting the total was far more reliable.
@@ -52,3 +54,4 @@ Python · pandas · scikit-learn · XGBoost · GeoPandas
 ### Links
 
 - Code: [github.com/eunjuyeon/busan-119-call-prediction](https://github.com/eunjuyeon/busan-119-call-prediction)
+- My sections of the report (Korean draft): [KNN and decision tree](/assets/pdf/busan-119-report-knn-decision-tree.pdf)
