@@ -7,7 +7,7 @@ category: development
 permalink: /projects/cpu-scheduling/
 ---
 
-**Operating Systems (COSE341), Korea University · Spring 2025 · term project**
+**Operating Systems (COSE341), Korea University · Spring 2025 · term project · individual**
 
 ### Overview
 
@@ -19,6 +19,10 @@ and prints a Gantt chart and performance metrics for each.
 - **Queues**: job, ready, and waiting queues (circular queue), with processes moving through NEW → READY → RUNNING → WAITING → TERMINATED
 - **Fair comparison**: the same process set is replayed for every algorithm
 - **Output**: per-tick event log, Gantt chart, and average waiting and turnaround time
+
+### My role
+
+- Designed and implemented the whole simulator on my own
 
 ### Tech
 

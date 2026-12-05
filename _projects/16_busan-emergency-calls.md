@@ -14,6 +14,11 @@ permalink: /projects/busan-emergency-calls/
 
 Can daily weather, calendar, and neighborhood demographics predict how many 119 (fire and emergency) calls each neighborhood of Busan will receive?
 
+### My role
+
+- Preprocessed the data
+- Built and evaluated the **KNN** and **decision tree** models
+
 ### Data
 
 - Daily 119 call counts per neighborhood in Busan, May 2020 – Oct 2023 (about 43k rows), with temperature, humidity, wind, gusts, and rainfall

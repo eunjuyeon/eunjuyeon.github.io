@@ -22,6 +22,7 @@ and **Attitude** (including alignment-faking tests that check whether a model be
 ### My role
 
 - Member of the team for dataset and benchmark construction
+- Preprocessed part of the benchmark data
 - Literature review on **how educational LLMs are evaluated**: evaluation methods and benchmark datasets
 - Co-author of the benchmark paper
 
