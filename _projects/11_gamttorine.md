@@ -23,9 +23,9 @@ designed around older users' needs.
 
 ### My role
 
-- Proposed the Gamttori character concept that became the core of the app
+- **Service planning and UI/UX design**: proposed the Gamttori character concept that became the core of the app,
+  and the idea of binding each user's 30 days of reflections into a personalized printed book at the end, so that older users could hold something they made and feel proud of it
 - Built the **entire frontend** (React Native / Expo): screen flow, login, poem reading with TTS/STT, story video playback, and the records calendar
-- Contributed to service planning and UI/UX design, including personalized printed books based on users' 30-day reflection journals
 
 ### User testing
 

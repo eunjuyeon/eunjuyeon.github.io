@@ -14,6 +14,8 @@ permalink: /projects/eojju/
 *"Eojju, are you sure about that? Don't just talk — bet on it!"*
 Eojju (Korean slang for "Oh, really?") is a mobile app for friendly bets between friends.
 
+<img src="/assets/img/projects/eojju-icon.jpg" class="img-fluid rounded z-depth-1" width="160" alt="Eojju app icon">
+
 ### Features
 
 - **Commit to a bet**: hang an item on a nail to lock in your bet, so there is no backing out

@@ -36,6 +36,9 @@ Can daily weather, calendar, and neighborhood demographics predict how many 119 
 Location and population were among the most important features, and wind speed ranked highest among weather variables.
 Per-category models performed poorly because daily counts per category are very sparse, so predicting the total was far more reliable.
 
+<img src="/assets/img/projects/busan-feature-importance.jpg" class="img-fluid rounded z-depth-1" alt="Decision tree feature importance">
+<div class="caption">Top 20 feature importances from the decision tree model.</div>
+
 ### Tech
 
 Python · pandas · scikit-learn · XGBoost · GeoPandas

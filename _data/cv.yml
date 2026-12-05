@@ -82,7 +82,7 @@ cv:
         summary: Machine learning team project predicting Busan emergency call patterns using weather and event data.
 
       - name: CPU Scheduling Simulator — 2025
-        summary: Implemented FCFS, SJF, Priority, RR, and Lottery scheduling in C using a circular queue structure and I/O handling.
+        summary: Implemented FCFS, SJF, Preemptive SJF, Priority, Preemptive Priority, RR, and Lottery scheduling in C using a circular queue structure and I/O handling.
 
     Experience:
       - company: Toss Foreigner Bridge Crew (3rd cohort), Viva Republica

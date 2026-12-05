@@ -14,6 +14,9 @@ permalink: /projects/i-can-speech/
 I Can Speech helps users prepare for presentations and interviews. The user records a practice run in the browser,
 speech-to-text turns it into a transcript, and an AI analysis report gives feedback.
 
+<img src="/assets/img/projects/icanspeech-dashboard.jpg" class="img-fluid rounded z-depth-1" alt="I Can Speech dashboard">
+<div class="caption">Dashboard with practice projects and scores.</div>
+
 ### Features
 
 - **Presentation practice**: upload slides (PDF) and a script, then record a run

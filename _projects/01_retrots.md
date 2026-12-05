@@ -17,13 +17,33 @@ RetroTS keeps numerical work and contextual judgment separate:
 
 - **PatchTST** encodes the time series and drives similarity search.
 - A sentence encoder (all-MiniLM-L6-v2) embeds the accompanying text, and **FAISS** retrieves candidates using chart and text similarity together.
-- An **LLM** checks each retrieved candidate and labels it as a valid analogue or a false similarity. The forecast is built from the valid ones only.
+- An **LLM** checks each retrieved candidate and labels it as a valid analogue or a false similarity. The forecast is built mainly from the valid ones.
+
+<img src="/assets/img/projects/retrots-overview.jpg" class="img-fluid rounded z-depth-1" alt="RetroTS framework overview">
+<div class="caption">Framework overview (figure from the team's final report).</div>
+
+### Results (Economy domain, Time-MMD, n = 144)
+
+| Method                     | Directional accuracy | MAE reduction vs. Pure TS |
+| -------------------------- | -------------------- | ------------------------- |
+| Pure TS (PatchTST)         | 53.47%               | –                         |
+| Time-LLM                   | 58.33%               | +5.63%                    |
+| Naive RAG (w/o reflection) | 61.81%               | +5.08%                    |
+| **RetroTS**                | **70.14%** (p < 0.0001) | **+11.14%**            |
+
+<img src="/assets/img/projects/retrots-results.png" class="img-fluid rounded z-depth-1" alt="RetroTS results on the Economy domain">
+<div class="caption">Economy domain results. I designed this figure.</div>
+
+The gain over Naive RAG isolates the contribution of LLM-based context verification.
+On FNSPID (individual stocks with news), the effect was not significant, which we interpret as evidence that the approach works only when the accompanying text is causal and structured.
 
 ### My role
 
-- Built and ran the pipeline on AWS EC2 (GPU instance), including FAISS indexing, LLM-based false-similarity filtering, and batch evaluation
-- Led model optimization for the Economy domain (Time-MMD), where RetroTS gave its strongest result
-- Preprocessed FNSPID (financial news and stock prices) and ran cross-domain failure analysis, using the weak FNSPID result as evidence that the approach depends on causal, structured text
+- Preprocessed and integrated **FNSPID** (financial news and stock prices)
+- Designed the **diverge analysis** framework, which isolates the LLM's contribution by comparing samples where RetroTS and Naive RAG predict different directions
+- Modified the model to reach the best results in the **Economy** domain, running the pipeline on an AWS EC2 GPU instance
+- Ran the **failure analysis** across FNSPID and other domains
+- Designed the result tables and figures, and wrote the Experiments, Analysis, and Conclusion sections of the report
 
 ### Tech
 
