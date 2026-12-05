@@ -54,9 +54,6 @@ cv:
         highlights:
           - Responsible for logistic regression hyperparameter tuning
 
-      - name: Cascade Ranking Pipeline (Advanced Information Retrieval, University of Tübingen, 2026)
-        summary: Built on ClueWeb12 / TREC Web Track; compared candidate set sizes, re-ranking, and rank fusion methods by retrieval metrics on a class leaderboard.
-
       - name: OpenLearnLM — 2025
         summary: Completed a literature review and contributing to early-stage evaluation design ahead of the model development phase.
 

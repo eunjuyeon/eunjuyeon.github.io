@@ -2,7 +2,8 @@
 layout: page
 title: Jansori (잔소리)
 description: An Android digital-detox app that turns screen-time limits into real-world missions
-importance: 4
+img: assets/img/projects/jansori-logo.jpg
+importance: 3
 category: development
 permalink: /projects/jansori/
 ---
@@ -16,10 +17,12 @@ when the user goes over their limit on an app, a voice "nag" reminds them, and t
 Slogan: *verify with action, overcome with motivation.*
 
 <div class="row mt-3">
-  <div class="col-sm"><img src="https://github.com/user-attachments/assets/268ba3f5-a02f-4bd4-9e78-c943f411e426" class="img-fluid rounded z-depth-1" alt="Jansori screen 1"></div>
-  <div class="col-sm"><img src="https://github.com/user-attachments/assets/b7bd5eb3-0b1b-454a-a780-f5fba1b2049d" class="img-fluid rounded z-depth-1" alt="Jansori screen 2"></div>
-  <div class="col-sm"><img src="https://github.com/user-attachments/assets/498bc4c1-8344-4b08-932b-33430c437b2c" class="img-fluid rounded z-depth-1" alt="Jansori screen 3"></div>
+  <div class="col-sm"><img src="/assets/img/projects/jansori-logo.jpg" class="img-fluid rounded z-depth-1" alt="Jansori loading screen"></div>
+  <div class="col-sm"><img src="/assets/img/projects/jansori-home.jpg" class="img-fluid rounded z-depth-1" alt="Jansori home: weekly report and per-app usage"></div>
+  <div class="col-sm"><img src="/assets/img/projects/jansori-calendar.jpg" class="img-fluid rounded z-depth-1" alt="Jansori calendar"></div>
+  <div class="col-sm"><img src="/assets/img/projects/jansori-photo.jpg" class="img-fluid rounded z-depth-1" alt="Jansori photo verification"></div>
 </div>
+<div class="caption">Loading screen, home (weekly report and per-app usage), monthly calendar, and a verification photo.</div>
 
 ### Features
 

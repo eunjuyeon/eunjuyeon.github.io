@@ -2,7 +2,7 @@
 layout: page
 title: Gamttorine (감또리네)
 description: A literature therapy app for older adults · CRP Competition, 1st Place
-img: assets/img/projects/gamttori-poster.jpg
+img: assets/img/projects/gamttori-character.jpg
 importance: 1
 category: development
 permalink: /projects/gamttorine/
@@ -16,6 +16,8 @@ Older adults in Korea face both emotional isolation and the lowest digital liter
 Literary therapy can help with mood and self-esteem in later life, but it is usually offered offline.
 Gamttorine brings its structure (*reading a poem → putting feelings into words → telling one's own story*) into a mobile app
 designed around older users' needs.
+
+<img src="/assets/img/projects/gamttori-character.jpg" class="img-fluid" width="160" alt="Gamttori character" style="float:right; margin-left:1rem;">
 
 - **30-day journey in 10 thematic blocks**, from "present self" and memories to relationships, values, and one's own story.
   Poems and reflective questions were chosen by the Korean-literature members of the team, with reference to literary-therapy research and psychological scales (GDS, RSES).

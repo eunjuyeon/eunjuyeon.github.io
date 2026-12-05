@@ -2,8 +2,8 @@
 layout: page
 title: Eojju (어쭈)
 description: A playful betting app where friends commit to a challenge and put something on the line
-img: assets/img/projects/eojju-icon.jpg
-importance: 4.5
+img: assets/img/projects/eojju-thumb.jpg
+importance: 5
 category: development
 permalink: /projects/eojju/
 ---
@@ -15,7 +15,8 @@ permalink: /projects/eojju/
 *"Eojju, are you sure about that? Don't just talk — bet on it!"*
 Eojju (Korean slang for "Oh, really?") is a mobile app for friendly bets between friends.
 
-<img src="/assets/img/projects/eojju-icon.jpg" class="img-fluid rounded z-depth-1" width="160" alt="Eojju app icon">
+<img src="/assets/img/projects/eojju-home.jpg" class="img-fluid rounded z-depth-1" width="260" alt="Eojju home screen">
+<div class="caption">Home screen: start a new contest to hatch your egg.</div>
 
 ### Features
 

@@ -2,7 +2,7 @@
 layout: page
 title: CPU Scheduling Simulator
 description: Comparing seven CPU scheduling algorithms with I/O bursts in C
-importance: 7
+importance: 8
 category: development
 permalink: /projects/cpu-scheduling/
 ---

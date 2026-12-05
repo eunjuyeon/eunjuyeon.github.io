@@ -36,7 +36,7 @@ and studying whether people can notice and correct an AI system when it misreads
 - **Building for people.** Services designed around a specific group of users, such as a literature therapy app for older adults
   ([Gamttorine](/projects/gamttorine/)) and a smart mirror for users with low vision ([Adaptive Vision Mirror](/projects/adaptive-vision-mirror/)).
 - **Checking context.** Retrieval pipelines and LLM-based verification of whether retrieved information actually fits the current situation
-  ([RetroTS](/projects/retrots/), [cascade ranking](/projects/cascade-ranking/)).
+  ([RetroTS](/projects/retrots/)).
 - **Testing with people.** User studies with physiological measurement, such as a [VR study on heartbeat feedback](/projects/vr-heartbeat-feedback/)
   across visual, auditory, and haptic channels.
 
