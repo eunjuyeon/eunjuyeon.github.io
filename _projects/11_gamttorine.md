@@ -38,6 +38,7 @@ stronger contrast, and faster loading. The next steps are a test with older adul
 ### Poster
 
 <div class="row mt-3 justify-content-center"><div class="col-sm-6"><a href="https://github.com/eunjuyeon/gamttori/blob/main/docs/poster.pdf"><img src="/assets/img/projects/gamttori-poster.jpg" class="img-fluid rounded" alt="Gamttorine CRP poster"></a></div></div>
+<div class="caption">CRP Competition poster. Click to open the PDF.</div>
 
 ### Tech
 
