@@ -2,7 +2,7 @@
 layout: page
 title: ㄱㄷ에게
 description: A retro-style anonymous messaging web app · SKYST Hackathon, 1st Place
-img: assets/img/projects/gdege-landing.jpg
+img: assets/img/projects/card-gdege-landing.jpg
 importance: 2
 category: development
 permalink: /projects/geudae-ege/

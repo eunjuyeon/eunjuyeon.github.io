@@ -2,7 +2,7 @@
 layout: page
 title: GOOSCAPE
 description: A 2D horror game about geese escaping a French foie gras farm
-img: assets/img/projects/gooscape-ending.jpg
+img: assets/img/projects/card-gooscape-ending.jpg
 importance: 6
 category: development
 permalink: /projects/gooscape/

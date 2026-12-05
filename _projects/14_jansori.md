@@ -2,7 +2,7 @@
 layout: page
 title: Jansori (잔소리)
 description: An Android digital-detox app that turns screen-time limits into real-world missions
-img: assets/img/projects/jansori-logo.jpg
+img: assets/img/projects/card-jansori-logo.jpg
 importance: 3
 category: development
 permalink: /projects/jansori/

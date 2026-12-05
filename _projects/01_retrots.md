@@ -2,7 +2,7 @@
 layout: page
 title: RetroTS
 description: Multimodal retrieval-augmented time-series forecasting with LLM-based context verification · selected as an outstanding project
-img: assets/img/projects/retrots-overview.jpg
+img: assets/img/projects/card-retrots-overview.jpg
 importance: 1
 category: research
 permalink: /projects/retrots/

@@ -2,7 +2,7 @@
 layout: page
 title: Busan Emergency Call Prediction
 description: Predicting 119 emergency calls in Busan from weather, calendar, and neighborhood data
-img: assets/img/projects/busan-feature-importance.jpg
+img: assets/img/projects/card-busan-feature-importance.jpg
 importance: 7
 category: development
 permalink: /projects/busan-emergency-calls/

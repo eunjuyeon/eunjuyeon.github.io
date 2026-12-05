@@ -2,7 +2,7 @@
 layout: page
 title: Eojju (어쭈)
 description: A betting app for friends, where your pet dragon grows with every win
-img: assets/img/projects/eojju-dragon.jpg
+img: assets/img/projects/card-eojju-dragon.jpg
 importance: 5
 category: development
 permalink: /projects/eojju/

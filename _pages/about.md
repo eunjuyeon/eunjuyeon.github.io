@@ -26,7 +26,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an undergraduate at Korea University, majoring in German Language & Literature with a double major in Computer Science and Engineering.
+I am an undergraduate at Korea University, majoring in German Language & Literature with a double major in Computer Science and Engineering (GPA 4.34 / 4.5).
 I am currently an exchange student at the University of Tübingen, Germany.
 
 I am interested in **human-AI interaction**: building AI systems that understand what a user wants in real settings,

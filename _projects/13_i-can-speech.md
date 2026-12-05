@@ -2,7 +2,7 @@
 layout: page
 title: I Can Speech
 description: Presentation and interview practice with speech-to-text and AI feedback
-img: assets/img/projects/ics-logo.jpg
+img: assets/img/projects/card-ics-logo.jpg
 importance: 4
 category: development
 permalink: /projects/i-can-speech/
