@@ -6,8 +6,7 @@ subtitle: Undergraduate in German Language &amp; Literature and Computer Science
 
 profile:
   align: right
-  # To show a photo, put it at assets/img/prof_pic.jpg and uncomment the line below.
-  # image: prof_pic.jpg
+  image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Exchange student, University of Tübingen</p>
