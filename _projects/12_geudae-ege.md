@@ -46,7 +46,7 @@ The sender is shown only by initials too.</div>
 
 ### My role
 
-- Led service planning and UI/UX design, including the feature list and development plan for the 24-hour build
+- Led service planning and UI/UX design, including the feature list and development plan
 - Came up with the **secret back side** idea (below)
 - Developed the frontend
 
@@ -55,7 +55,7 @@ The sender is shown only by initials too.</div>
 The sender can lock part of the letter, or their own initials, with a **4-digit PIN** that only the two of them would know,
 such as a date that means something to both.
 A reader who suspects the letter is for them tries the number they have in mind, and if it is right, the back of the letter opens with the fuller message.
-The data model and API were designed for this (a hidden message, a PIN, and a limit on attempts),
+The data model already includes fields for this (a hidden message and a PIN), and a limit on PIN attempts was planned,
 but we ran out of time during the hackathon, so it is left as the next step.
 
 ### Tech
