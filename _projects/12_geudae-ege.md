@@ -15,6 +15,9 @@ permalink: /projects/geudae-ege/
 ㄱㄷ에게 is a retro-style anonymous messaging web app that uses Korean initial consonants (초성).
 The interface is built around a phone and letter metaphor, with layouts for both mobile and desktop.
 
+The idea: you write a letter to someone using only their initials (and optionally their university), without saying who you are.
+Anyone who searches for those initials can find the letter, so the receiver is left wondering, *is this letter for me?*
+
 ### How it works
 
 Screenshots from running the frontend locally with sample letters.
@@ -33,7 +36,7 @@ The phone then offers two choices: go to your mailbox or write a letter.</div>
   <div class="col-sm-4"><img src="/assets/img/projects/gdege-06-view.jpg" class="img-fluid rounded" alt="Viewing a single letter"></div>
 </div>
 <div class="caption"><b>2. Read letters addressed to your initials.</b> The mailbox lists every letter sent to your initials, on the paper the sender chose.
-Each letter can be opened on its own page, shared with a link, or turned over to see its back.</div>
+Each letter can be opened on its own page, shared with a link, or turned over to the back (see the secret-letter idea below).</div>
 
 <div class="row mt-3">
   <div class="col-sm-4"><img src="/assets/img/projects/gdege-05-post.jpg" class="img-fluid rounded" alt="Writing a letter"></div>
@@ -43,8 +46,17 @@ The sender is shown only by initials too.</div>
 
 ### My role
 
-- Led service planning and UI/UX design
+- Led service planning and UI/UX design, including the feature list and development plan for the 24-hour build
+- Came up with the **secret back side** idea (below)
 - Developed the frontend
+
+### Planned next step: a secret back side
+
+The sender can lock part of the letter, or their own initials, with a **4-digit PIN** that only the two of them would know,
+such as a date that means something to both.
+A reader who suspects the letter is for them tries the number they have in mind, and if it is right, the back of the letter opens with the fuller message.
+The data model and API were designed for this (a hidden message, a PIN, and a limit on attempts),
+but we ran out of time during the hackathon, so it is left as the next step.
 
 ### Tech
 
