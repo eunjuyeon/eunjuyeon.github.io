@@ -13,7 +13,7 @@ profile:
     <p>Winter Semester 2026/27</p>
     <p>Seoul, Republic of Korea</p>
 
-selected_papers: false # includes a list of papers marked as "selected={true}"
+selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
@@ -40,4 +40,4 @@ and studying whether people can notice and correct an AI system when it misreads
 - **Testing with people.** User studies with physiological measurement, such as a [VR study on heartbeat feedback](/projects/vr-heartbeat-feedback/)
   across visual, auditory, and haptic channels.
 
-See [projects](/projects/) for details, or download my [CV](/assets/pdf/JuyeonEun_CV.pdf).
+See [publications](/publications/) and [projects](/projects/) for details, or download my [CV](/assets/pdf/JuyeonEun_CV.pdf).

@@ -5,7 +5,7 @@ permalink: /projects/
 description: Research and coursework projects, and services I have designed and built.
 nav: true
 nav_order: 1
-display_categories: [research, development]
+display_categories: [research, development, other]
 horizontal: false
 ---
 
