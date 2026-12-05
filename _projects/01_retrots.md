@@ -31,4 +31,5 @@ Python · PyTorch · PatchTST · SentenceTransformers · FAISS · LLM APIs · AW
 
 ### Links
 
-- Code: [github.com/seohyeon0508/RETROTS](https://github.com/seohyeon0508/RETROTS) (team repository)
+- Code: [github.com/seohyeon0508/RETROTS](https://github.com/seohyeon0508/RETROTS)
+- Final report: [Team7_RetroTS_FinalReport.pdf](https://github.com/seohyeon0508/RETROTS/blob/main/Team7_RetroTS_FinalReport.pdf)
