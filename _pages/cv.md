@@ -17,7 +17,8 @@ toc:
   .cv h2 { font-size: 1.25rem; font-weight: 600; border-bottom: 1px solid var(--global-text-color); padding-bottom: .25rem; margin: 1.8rem 0 .8rem; }
   .cv .entry { margin-bottom: .75rem; }
   .cv .entry-head { display: flex; justify-content: space-between; gap: 1rem; }
-  .cv .entry-head .when { font-style: italic; white-space: nowrap; color: var(--global-text-color-light); }
+  .cv .entry-head .when { font-style: italic; white-space: nowrap; flex-shrink: 0; padding-right: 0.25em; color: var(--global-text-color-light); }
+  .cv .entry-head > div:first-child { min-width: 0; }
   .cv .entry ul { margin: .15rem 0 0; padding-left: 1.2rem; }
   .cv .entry li { margin: 0; }
   .cv .sub { font-style: italic; }
@@ -77,7 +78,7 @@ Exchange Student, Winter Semester 2026/27<br>
 <ul><li>VR user study comparing visual, auditory, and haptic heartbeat feedback (normal vs. fast); implemented haptic feedback and Unity–VR integration, with ECG (Polar) measurement.</li></ul></div>
 
 <div class="entry"><div class="entry-head"><div><b><a href="/projects/gazeadhd/">GazeADHD</a></b> · Health Innovation Lab, University of Tübingen</div><div class="when">2026 – in progress</div></div>
-<ul><li>Interdisciplinary team of computer science and medical students, supervised by a professor and two tutors: a Nextflow ML pipeline on children's pupil and gaze data; model tuning, lapse label design, and analysis.</li></ul></div>
+<ul><li>Interdisciplinary team of computer science and medical students, supervised by a professor and tutors: a Nextflow ML pipeline on children's pupil and gaze data; model tuning, lapse label design, and analysis.</li></ul></div>
 
 <div class="entry"><div class="entry-head"><div><b><a href="/projects/retrots/">RetroTS</a></b> · NLP course, Korea University</div><div class="when">2026</div></div>
 <ul><li>Multimodal time-series forecasting with PatchTST embeddings, FAISS retrieval, and LLM-based contextual verification; led Economy-domain optimization, FNSPID preprocessing, and cross-domain failure analysis.</li>

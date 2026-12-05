@@ -10,7 +10,7 @@ permalink: /projects/gazeadhd/
 **Health Innovation Lab, University of Tübingen · Winter 2026/27 · interdisciplinary team project**
 
 The Health Innovation Lab brings together medical and computer science students at the University of Tübingen,
-supervised by a professor and two tutors. Our team includes a medical student.
+supervised by a professor and tutors. Our team includes a medical student.
 
 > **🚧 In progress.** This page describes work so far and will be updated as the project develops.
 
