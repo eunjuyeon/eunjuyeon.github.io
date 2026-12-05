@@ -40,7 +40,7 @@ while a broken feeding machine shoots feed at you like popcorn.
 **Endings.** Get caught, and it is game over. Reach the exit with everyone, and you are free:
 the geese end up roaming a grassy campus — a nod to the geese that actually live on the KAIST campus.
 
-<img src="/assets/img/projects/gooscape-ending.jpg" class="img-fluid rounded" alt="Happy ending: geese free on a campus">
+<div class="row mt-3"><div class="col-sm-6"><img src="/assets/img/projects/gooscape-ending.jpg" class="img-fluid rounded" alt="Happy ending: geese free on a campus"></div></div>
 <div class="caption">Happy ending.</div>
 
 ### Tech

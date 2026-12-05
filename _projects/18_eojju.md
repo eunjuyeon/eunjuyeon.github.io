@@ -8,6 +8,10 @@ category: development
 permalink: /projects/eojju/
 ---
 
+<style>
+  .shots img { width: 100%; aspect-ratio: 9 / 19; object-fit: contain; background: #fff; }
+</style>
+
 **KAIST Immersion Camp (Madcamp), Week 3 · Summer 2025 · team of 2**
 
 ### Overview
@@ -26,51 +30,51 @@ You hang a prize on the nail, and once it is up, there is no backing out.
 **1. Home and your pet.** Each user raises a pet that starts as an egg.
 It hatches after the first win, evolves after 5 wins, and reaches its final form after 10 wins.
 
-<div class="row mt-3">
-  <div class="col-sm"><img src="/assets/img/projects/eojju-home.jpg" class="img-fluid rounded" alt="Home screen with an egg"></div>
-  <div class="col-sm"><img src="/assets/img/projects/eojju-pets.jpg" class="img-fluid rounded" alt="Pet growth stages: egg, baby dragon, dragon, final form"></div>
+<div class="row mt-3 shots">
+  <div class="col-6 col-sm-3 mb-3"><img src="/assets/img/projects/eojju-home.jpg" class="img-fluid rounded" alt="Home screen with an egg"></div>
+  <div class="col-12 col-sm-6 mb-3 d-flex align-items-center"><img src="/assets/img/projects/eojju-pets.jpg" class="img-fluid rounded" style="aspect-ratio:auto" alt="Pet growth stages: egg, baby dragon, dragon, final form"></div>
 </div>
 <div class="caption">Home screen, and the pet growth stages (egg → 1 win → 5 wins → 10 wins).</div>
 
 **2. Today's horoscope and my page.** A zodiac fortune that changes every day adds a little tension before a contest,
 and my page shows each user's win rate.
 
-<div class="row mt-3">
-  <div class="col-sm-3"><img src="/assets/img/projects/eojju-horoscope.jpg" class="img-fluid rounded" alt="Today's horoscope"></div>
-  <div class="col-sm-3"><img src="/assets/img/projects/eojju-mypage.jpg" class="img-fluid rounded" alt="My page with win rate"></div>
+<div class="row mt-3 shots">
+  <div class="col-6 col-sm-3 mb-3"><img src="/assets/img/projects/eojju-horoscope.jpg" class="img-fluid rounded" alt="Today's horoscope"></div>
+  <div class="col-6 col-sm-3 mb-3"><img src="/assets/img/projects/eojju-mypage.jpg" class="img-fluid rounded" alt="My page with win rate"></div>
 </div>
 
 **3. Start a new bet.** Enter the bet's name, what it is about, who is playing, a deadline, and what is at stake.
 Type the prize and the app finds a picture of it automatically.
 
-<div class="row mt-3">
-  <div class="col-sm-3"><img src="/assets/img/projects/eojju-new-bet.jpg" class="img-fluid rounded" alt="New bet form"></div>
+<div class="row mt-3 shots">
+  <div class="col-6 col-sm-3 mb-3"><img src="/assets/img/projects/eojju-new-bet.jpg" class="img-fluid rounded" alt="New bet form"></div>
 </div>
 
 **4. Records and results.** The records page lists ongoing bets and past results. When a bet ends, you choose the winner:
 the winner sees *YOU WIN!* with a button to ask for the prize, and the loser sees *YOU LOSE…* with a button to send it as a KakaoTalk gift.
 
-<div class="row mt-3">
-  <div class="col-sm-3"><img src="/assets/img/projects/eojju-records.jpg" class="img-fluid rounded" alt="Ongoing bets"></div>
-  <div class="col-sm-3"><img src="/assets/img/projects/eojju-records-done.jpg" class="img-fluid rounded" alt="Records with a win and a finished bet"></div>
-  <div class="col-sm-3"><img src="/assets/img/projects/eojju-choose-winner.jpg" class="img-fluid rounded" alt="Choosing the winner"></div>
+<div class="row mt-3 shots">
+  <div class="col-6 col-sm-3 mb-3"><img src="/assets/img/projects/eojju-records.jpg" class="img-fluid rounded" alt="Ongoing bets"></div>
+  <div class="col-6 col-sm-3 mb-3"><img src="/assets/img/projects/eojju-records-done.jpg" class="img-fluid rounded" alt="Records with a win and a finished bet"></div>
+  <div class="col-6 col-sm-3 mb-3"><img src="/assets/img/projects/eojju-choose-winner.jpg" class="img-fluid rounded" alt="Choosing the winner"></div>
 </div>
-<div class="row mt-3">
-  <div class="col-sm-3"><img src="/assets/img/projects/eojju-win.jpg" class="img-fluid rounded" alt="YOU WIN screen"></div>
-  <div class="col-sm-3"><img src="/assets/img/projects/eojju-lose.jpg" class="img-fluid rounded" alt="YOU LOSE screen"></div>
+<div class="row mt-3 shots">
+  <div class="col-6 col-sm-3 mb-3"><img src="/assets/img/projects/eojju-win.jpg" class="img-fluid rounded" alt="YOU WIN screen"></div>
+  <div class="col-6 col-sm-3 mb-3"><img src="/assets/img/projects/eojju-lose.jpg" class="img-fluid rounded" alt="YOU LOSE screen"></div>
 </div>
 
 **5. Draw.** For 1 to 6 players, enter names in order and open the treasure chest to decide the order by luck.
 
-<div class="row mt-3">
-  <div class="col-sm-3"><img src="/assets/img/projects/eojju-draw-setup.jpg" class="img-fluid rounded" alt="Draw setup"></div>
-  <div class="col-sm-3"><img src="/assets/img/projects/eojju-draw-result.jpg" class="img-fluid rounded" alt="Draw result"></div>
+<div class="row mt-3 shots">
+  <div class="col-6 col-sm-3 mb-3"><img src="/assets/img/projects/eojju-draw-setup.jpg" class="img-fluid rounded" alt="Draw setup"></div>
+  <div class="col-6 col-sm-3 mb-3"><img src="/assets/img/projects/eojju-draw-result.jpg" class="img-fluid rounded" alt="Draw result"></div>
 </div>
 
 **6. Ranking.** Compare win records with all users or only with friends.
 
-<div class="row mt-3">
-  <div class="col-sm-3"><img src="/assets/img/projects/eojju-ranking.jpg" class="img-fluid rounded" alt="Friend ranking"></div>
+<div class="row mt-3 shots">
+  <div class="col-6 col-sm-3 mb-3"><img src="/assets/img/projects/eojju-ranking.jpg" class="img-fluid rounded" alt="Friend ranking"></div>
 </div>
 
 ### Ideas for next steps
