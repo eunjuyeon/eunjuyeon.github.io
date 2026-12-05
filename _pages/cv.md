@@ -4,7 +4,7 @@ permalink: /cv/
 title: CV
 nav: true
 nav_order: 2
-description: <a href="/assets/pdf/JuyeonEun_CV.pdf">Download PDF</a>
+description: 
 toc:
   sidebar: left
 ---
@@ -24,6 +24,8 @@ toc:
   .cv table.kv td { padding: .1rem .8rem .1rem 0; vertical-align: top; border: none; }
   .cv table.kv td:first-child { font-weight: 600; white-space: nowrap; }
 </style>
+
+<p><a class="btn btn-sm z-depth-0" href="/assets/pdf/JuyeonEun_CV.pdf" target="_blank"><i class="fa-solid fa-file-pdf"></i> Download PDF</a></p>
 
 <div class="cv" markdown="1">
 
