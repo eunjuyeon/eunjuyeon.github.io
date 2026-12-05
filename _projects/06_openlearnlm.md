@@ -25,7 +25,7 @@ and **Attitude** (including alignment-faking tests that check whether a model be
 - Literature review on **how educational LLMs are evaluated**: evaluation methods and benchmark datasets
 - Co-author of the benchmark paper
 
-### Publication
+### Paper (arXiv preprint)
 
 - U. Lee, S. Lee, H. Choi, J. Lee, H. Park, Y. Jeon, S. Cho, M. Kang, J. Koh, J. Bae, M. Nam, **J. Eun**, Y. Jung, and Y. Jeong.
   "OpenLearnLM Benchmark: A Unified Framework for Evaluating Knowledge, Skill, and Attitude in Educational Large Language Models."
