@@ -2,6 +2,7 @@
 layout: page
 title: GOOSCAPE
 description: A 2D horror game set on a French foie gras farm
+img: assets/img/projects/gooscape-sign.jpg
 importance: 5
 category: development
 permalink: /projects/gooscape/

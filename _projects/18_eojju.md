@@ -2,6 +2,7 @@
 layout: page
 title: Eojju (어쭈)
 description: A playful betting app where friends commit to a challenge and put something on the line
+img: assets/img/projects/eojju-icon.jpg
 importance: 4.5
 category: development
 permalink: /projects/eojju/

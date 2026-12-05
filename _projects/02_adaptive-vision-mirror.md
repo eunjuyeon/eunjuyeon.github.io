@@ -2,6 +2,7 @@
 layout: page
 title: Adaptive Vision Mirror
 description: A hands-free smart mirror that magnifies what you look at, controlled by gaze, hand gestures, and voice
+img: assets/img/projects/avm-architecture.jpg
 importance: 2
 category: research
 permalink: /projects/adaptive-vision-mirror/

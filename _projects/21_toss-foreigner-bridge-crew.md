@@ -2,6 +2,7 @@
 layout: page
 title: Toss Foreigner Bridge Crew
 description: Social media content for foreign visitors to Korea, comparing English and German versions
+img: assets/img/projects/toss-visitor-card-guide.jpg
 importance: 1
 category: other
 permalink: /projects/toss-foreigner-bridge-crew/

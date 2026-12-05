@@ -2,6 +2,7 @@
 layout: page
 title: Gamttorine (감또리네)
 description: A literature therapy app for older adults · CRP Competition, 1st Place
+img: assets/img/projects/gamttori-poster.jpg
 importance: 1
 category: development
 permalink: /projects/gamttorine/
