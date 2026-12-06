@@ -38,7 +38,7 @@ Semi-structured interviews with five people who groom without corrective lenses 
 
 Built in Python / PyQt5 with three concurrent threads: a UI thread, a **vision thread** (camera at 30 fps, MediaPipe, OpenCV, EyeGestures), and a voice thread (SpeechRecognition).
 
-<div class="row mt-3 justify-content-center"><div class="col-12"><img src="/assets/img/projects/avm-architecture.jpg" class="img-fluid rounded" alt="Adaptive Vision Mirror system architecture"></div></div>
+<div class="row mx-0 mt-3 justify-content-center"><div class="col-12"><img src="/assets/img/projects/avm-architecture.jpg" class="img-fluid rounded" alt="Adaptive Vision Mirror system architecture"></div></div>
 <div class="caption">Development workflow and system architecture (figure from the team's final report).</div>
 
 ### User study
@@ -51,7 +51,7 @@ SUS- and UEQ-based questionnaires, and a debrief interview.
 - All five participants adapted to **gaze tracking** without training and described it as natural. One participant spontaneously used the mouth-zoom mode to remove a food particle.
 - Voice commands often needed several attempts, and four participants said the image felt "like a webcam, not a mirror." The main lesson: in assistive UI, users need to see **why** a command failed, not only that it failed.
 
-<div class="row mt-3 justify-content-center">
+<div class="row mx-0 mt-3 justify-content-center">
   <div class="col-sm"><img src="/assets/img/projects/avm-sus.jpg" class="img-fluid rounded" alt="SUS scores per participant"></div>
   <div class="col-sm"><img src="/assets/img/projects/avm-ueq.jpg" class="img-fluid rounded" alt="UEQ scores per dimension"></div>
 </div>

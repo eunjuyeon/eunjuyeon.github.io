@@ -16,7 +16,7 @@ Toss is a Korean finance app. Our team created Instagram card news and reels tha
 use Toss services in Korea, such as payments, top-ups, transfers, and transit cards.
 Because all four of us were living in Germany, we produced the same content in **English and German** from the start and compared how each version performed.
 
-<div class="row mt-3 justify-content-center"><div class="col-sm-5"><img src="/assets/img/projects/toss-visitor-card-guide.jpg" class="img-fluid rounded" alt="How to get the Toss visitor card, Instagram card news cover"></div></div>
+<div class="row mx-0 mt-3 justify-content-center"><div class="col-sm-5"><img src="/assets/img/projects/toss-visitor-card-guide.jpg" class="img-fluid rounded" alt="How to get the Toss visitor card, Instagram card news cover"></div></div>
 <div class="caption">Card news: a step-by-step guide to the Toss visitor card.</div>
 
 ### My role

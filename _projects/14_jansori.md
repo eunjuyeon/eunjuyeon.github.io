@@ -27,21 +27,21 @@ Slogan: *verify with action, overcome with motivation.*
 
 ### How it works
 
-<div class="row mt-3 justify-content-center shots">
+<div class="row mx-0 mt-3 justify-content-center shots">
   <div class="col-6 col-sm-3 mb-3"><img src="/assets/img/projects/jansori-logo.jpg" class="img-fluid rounded" alt="Jansori loading screen"></div>
   <div class="col-6 col-sm-3 mb-3"><img src="/assets/img/projects/jansori-home.jpg" class="img-fluid rounded" alt="Jansori home: weekly report and per-app usage"></div>
 </div>
 <div class="caption"><b>1. Home.</b> After the loading screen, the home shows this week's success rate, average screen time per day,
 and today's usage for each app. Apps close to their limit are highlighted.</div>
 
-<div class="row mt-3 justify-content-center shots">
+<div class="row mx-0 mt-3 justify-content-center shots">
   <div class="col-6 col-sm-3 mb-3"><img src="/assets/img/projects/jansori-limit-set.jpg" class="img-fluid rounded" alt="Setting a time limit for Instagram"></div>
   <div class="col-6 col-sm-3 mb-3"><img src="/assets/img/projects/jansori-app-detail.jpg" class="img-fluid rounded" alt="Instagram detail with weekly report"></div>
 </div>
 <div class="caption"><b>2. Set a limit for each app.</b> Tap an app to set a daily limit in hours and minutes.
 The app page then shows its weekly success rate, average use, and a day-by-day report (success, or not applied).</div>
 
-<div class="row mt-3 justify-content-center shots">
+<div class="row mx-0 mt-3 justify-content-center shots">
   <div class="col-6 col-sm-3 mb-3"><img src="/assets/img/projects/jansori-alert-settings.jpg" class="img-fluid rounded" alt="Alert settings"></div>
   <div class="col-6 col-sm-3 mb-3"><img src="/assets/img/projects/jansori-phrases.jpg" class="img-fluid rounded" alt="Choosing a nagging phrase"></div>
   <div class="col-6 col-sm-3 mb-3"><img src="/assets/img/projects/jansori-edition.jpg" class="img-fluid rounded" alt="Idol edition phrases"></div>
@@ -50,7 +50,7 @@ The app page then shows its weekly success rate, average use, and a day-by-day r
 a default phrase, an idol edition where each member suggests a different break (read a page, eat something, take a photo),
 or a phrase you write yourself.</div>
 
-<div class="row mt-3 justify-content-center shots">
+<div class="row mx-0 mt-3 justify-content-center shots">
   <div class="col-6 col-sm-3 mb-3"><img src="/assets/img/projects/jansori-calendar.jpg" class="img-fluid rounded" alt="Monthly calendar"></div>
   <div class="col-6 col-sm-3 mb-3"><img src="/assets/img/projects/jansori-photo.jpg" class="img-fluid rounded" alt="Photo verification"></div>
 </div>
@@ -59,7 +59,7 @@ The calendar marks each day as a success or failure and keeps the photos, and th
 
 ### Demo videos
 
-<div class="row mt-3 justify-content-center shots">
+<div class="row mx-0 mt-3 justify-content-center shots">
   <div class="col-sm-4"><video src="/assets/video/jansori-demo-setup.mp4" poster="/assets/video/jansori-demo-setup-poster.jpg" class="img-fluid rounded" controls preload="none" playsinline></video></div>
   <div class="col-sm-4"><video src="/assets/video/jansori-demo-alert.mp4" poster="/assets/video/jansori-demo-alert-poster.jpg" class="img-fluid rounded" controls preload="none" playsinline></video></div>
   <div class="col-sm-4"><video src="/assets/video/jansori-demo-verify.mp4" poster="/assets/video/jansori-demo-verify-poster.jpg" class="img-fluid rounded" controls preload="none" playsinline></video></div>
