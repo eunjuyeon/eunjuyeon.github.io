@@ -12,7 +12,7 @@ permalink: /projects/eojju/
   .shots img { width: 100%; aspect-ratio: 9 / 19; object-fit: contain; background: #fff; }
 </style>
 
-**KAIST Immersion Camp (Madcamp), Week 3 · Summer 2025 · team of 2**
+**KAIST Immersion Camp (Madcamp) · Summer 2025 · 1-week project · team of 2**
 
 ### Overview
 

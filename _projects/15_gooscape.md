@@ -8,7 +8,7 @@ category: development
 permalink: /projects/gooscape/
 ---
 
-**KAIST Immersion Camp (Madcamp), Week 4 · Summer 2025 · team of 2**
+**KAIST Immersion Camp (Madcamp) · Summer 2025 · 1-week project · team of 2**
 
 ### Overview
 
