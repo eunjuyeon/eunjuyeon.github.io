@@ -7,7 +7,7 @@ category: research
 permalink: /projects/gazeadhd/
 ---
 
-**Health Innovation Lab, University of Tübingen · Winter 2026/27 · interdisciplinary team project**
+**Health Innovation Lab (Prof. Christina Kulka), University of Tübingen · Winter 2026/27 · interdisciplinary team project**
 
 > **🚧 In progress.** This page describes work so far and will be updated as the project develops.
 
