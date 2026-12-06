@@ -39,4 +39,4 @@ and studying whether people can notice and correct an AI system when it misreads
 - **Testing with people.** User studies with physiological measurement, such as a [VR study on heartbeat feedback](/projects/vr-heartbeat-feedback/)
   across visual, auditory, and haptic channels.
 
-See [projects](/projects/) for details, or download my [CV](/assets/pdf/JuyeonEun_CV.pdf).
+See [projects](/projects/) for details, or download my [CV](/assets/pdf/CV_JuyeonEun.pdf).
