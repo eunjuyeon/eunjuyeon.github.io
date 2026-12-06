@@ -69,4 +69,4 @@ React · Vite · Redux Toolkit · React Router · Styled Components · Axios
 
 ### Links
 
-- Code (frontend): [github.com/SunshineTunaKimbap/ToYou_frontend](https://github.com/SunshineTunaKimbap/ToYou_frontend)
+- Code (frontend): [ToYou_frontend on GitHub](https://github.com/SunshineTunaKimbap/ToYou_frontend)
