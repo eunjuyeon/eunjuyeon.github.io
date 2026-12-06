@@ -115,7 +115,7 @@ Exchange Student, Winter Semester 2026/27<br>
 ## Skills
 
 <table class="kv">
-<tr><td>Programming</td><td>Python, C, HTML/CSS/JavaScript (intermediate); Unity (basic)</td></tr>
+<tr><td>Programming</td><td>Python, C, HTML/CSS/JavaScript, Unity</td></tr>
 <tr><td>Tools</td><td>MySQL, Git / GitHub, Figma (UI/UX design &amp; prototyping)</td></tr>
 </table>
 
