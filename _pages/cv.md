@@ -49,6 +49,9 @@ Interested in **human-AI interaction**: building AI systems that understand what
 <div class="entry"><div class="entry-head"><div><b>Marketing &amp; Planning</b>, Toss Foreigner Bridge Crew (3rd cohort), Viva Republica</div><div class="when">Nov 2026 – Dec 2026</div></div>
 <ul><li>Planned Instagram content for foreign visitors in English and German, and compared engagement across languages. <a href="/projects/toss-foreigner-bridge-crew/">[details]</a></li></ul></div>
 
+<div class="entry"><div class="entry-head"><div><b>Volunteer Tutor</b>, Jongno Community Child Center, Seoul</div><div class="when">Dec 2025 – Jan 2026</div></div>
+<ul><li>Tutored children at a local community child center (60 hours, 15 sessions).</li></ul></div>
+
 <div class="entry"><div class="entry-head"><div><b>Student Assistant</b>, Digital Strategy Team, Korea University</div><div class="when">Mar 2025 – Jul 2026</div></div></div>
 
 <div class="entry"><div class="entry-head"><div><b>Student Assistant</b>, Information Center, Korea University Central Library</div><div class="when">Dec 2024 – Jul 2026</div></div></div>
