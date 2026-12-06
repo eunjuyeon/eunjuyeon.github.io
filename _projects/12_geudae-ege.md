@@ -12,7 +12,7 @@ permalink: /projects/geudae-ege/
   .shots img { width: 100%; aspect-ratio: 9 / 19; object-fit: contain; background: #fff; }
 </style>
 
-**SKYST Hackathon · 2025 · 20-hour hackathon · 1st Place**
+**SKYST Hackathon · 2025 · 18-hour hackathon · 1st Place**
 
 ### Overview
 
