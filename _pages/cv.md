@@ -109,7 +109,7 @@ Exchange Student, Winter Semester 2026/27<br>
 
 <div class="entry"><div class="entry-head"><div><b>Future Leaders Award</b> (with scholarship), Korea University Women Faculty Association</div><div class="when">2026</div></div></div>
 <div class="entry"><div class="entry-head"><div><b>Selected Scholar</b>, Humanities 100-Year Scholarship, Korea Student Aid Foundation</div><div class="when">2025 – 2026</div></div></div>
-<div class="entry"><div class="entry-head"><div><b>1st Place</b>, CRP Competition, Korea University</div><div class="when">2025</div></div></div>
+<div class="entry"><div class="entry-head"><div><b>1st Place (Excellence Award)</b>, KU Creative X Creative Research Project, Korea University</div><div class="when">2025</div></div></div>
 <div class="entry"><div class="entry-head"><div><b>1st Place</b>, SKYST Hackathon</div><div class="when">2025</div></div></div>
 <div class="entry"><div class="entry-head"><div><b>Dean's Award</b>, College of Liberal Arts, Korea University</div><div class="when">2025</div></div></div>
 <div class="entry"><div class="entry-head"><div><b>1st Place</b>, German Translation Contest, Korea University</div><div class="when">2024</div></div></div>

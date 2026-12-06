@@ -8,7 +8,7 @@ category: development
 permalink: /projects/gamttorine/
 ---
 
-**Creative Research Project (CRP), Korea University · 2025 · team of 6 · 1st Place**
+**KU Creative X Creative Research Project (CRP), Korea University · 2025 · team of 6 · 1st Place (Excellence Award)**
 
 ### Overview
 
