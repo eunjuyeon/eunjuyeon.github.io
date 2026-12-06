@@ -20,7 +20,7 @@ RetroTS keeps numerical work and contextual judgment separate:
 - A sentence encoder (all-MiniLM-L6-v2) embeds the accompanying text, and **FAISS** retrieves candidates using chart and text similarity together.
 - An **LLM** checks each retrieved candidate and labels it as a valid analogue or a false similarity. The forecast is built mainly from the valid ones.
 
-<div class="row mx-0 mt-3 justify-content-center"><div class="col-12"><img src="/assets/img/projects/retrots-overview.jpg" class="img-fluid rounded" alt="RetroTS framework overview"></div></div>
+<div class="row mt-3 justify-content-center" style="margin-left:0;margin-right:0"><div class="col-12"><img src="/assets/img/projects/retrots-overview.jpg" class="img-fluid rounded" alt="RetroTS framework overview"></div></div>
 <div class="caption">Framework overview (figure from the team's final report).</div>
 
 ### My role
@@ -42,7 +42,7 @@ Economy domain of Time-MMD (n = 144).
 | Naive RAG (w/o reflection) | 61.81%               | +5.08%                    |
 | **RetroTS**                | **70.14%** (p < 0.0001) | **+11.14%**            |
 
-<div class="row mx-0 mt-3 justify-content-center"><div class="col-12"><img src="/assets/img/projects/retrots-results.png" class="img-fluid rounded" alt="RetroTS results on the Economy domain"></div></div>
+<div class="row mt-3 justify-content-center" style="margin-left:0;margin-right:0"><div class="col-12"><img src="/assets/img/projects/retrots-results.png" class="img-fluid rounded" alt="RetroTS results on the Economy domain"></div></div>
 <div class="caption">Economy domain results. I designed this figure.</div>
 
 The gain over Naive RAG isolates the contribution of LLM-based context verification.
